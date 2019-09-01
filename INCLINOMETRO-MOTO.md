@@ -10,7 +10,17 @@ Obtener en la pantalla los grados de inclinación en cada momento y con opción 
 ## Tabla de materiales
 
 En la siguiente tabla tenemos el material necesario para comprobar el funcionamiento del sensor y de la pantalla 
-Material Cantidad Arduino nano 1 MPU 6050 1 Pantalla Oled 0`96” 1 Resistencia 10K ohm 1 Interruptor/Pulsador 1 Protoboard 1 Cables Protoboard ± 15
+
+Material | Cantidad
+------------ | ------------ 
+Arduino nano | 1
+Sensor MPU6050 | 1
+Pantalla Oled 0’96” | 1
+Resistencia 10K ohm | 1
+Interruptor/Pulsador | 1
+Protoboard | 1
+Cables | ± 15
+
 
 ## Esquema eléctrico
 
@@ -41,7 +51,13 @@ Para alimentarlo, habría que comprobar con el polímetro los puntos para coger 
 ## Presupuesto
 
 En la siguiente tabla tenemos el presupuesto del proyecto. </p>
-Material Precio Arduino nano 2,55€ Sensor MPU6050 1,99€ Pantalla Oled 0’96” 1,81€ TOTAL 6,35€
+    
+Material | Precio 
+------------ | ------------ 
+Arduino nano | 2,55€
+Sensor MPU6050 | 1,99€
+Pantalla Oled 0’96” | 1,81€ 
+ | TOTAL: | 6,35€
 
 Al presupuesto faltaría añadir el coste de la pequeña PCB en la que he estañado todos los componentes, la cual la he realizado en CIFP DON BOSCO LHII.
 
@@ -62,7 +78,7 @@ Las librerías con los programas de ejemplo los he obtenido de los siguientes en
 Simulador esquema eléctrico:</p>
  - http://fritzing.org/download/  </p>
 
-3D </p>
+3D: </p>
 
  - https://www.thingiverse.com/thing:2248520 </p>
 
