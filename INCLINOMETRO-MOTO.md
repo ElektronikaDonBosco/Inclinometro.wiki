@@ -2,7 +2,7 @@
 
 Este proyecto consiste en mostrar en una pequeña pantalla Oled de 0’96” el ángulo de inclinación de la moto en todo momento cogiendo la señal del sensor MPU6050 y controlado por un arduino nano. </p>
 Aprovechando que el sensor MPU6050 tiene también sensor de temperatura, mediante un pulsador/interruptor podremos cambiar si lo que nos muestra en pantalla es el ángulo de inclinación o la temperatura ambiente. </p>
-Proyecto desarrollado por Jon Mikel Iturraran Garmendia.   </p>
+Proyecto desarrollado por Jon Mikel Iturraran Garmendia. 
 
 ## Objetivo
 
@@ -25,12 +25,12 @@ Cables | ± 15
 
 ## Esquema eléctrico
 
-En la siguiente imagen tenemos el esquema eléctrico necesario para cablear los componentes </p>
+En la siguiente imagen tenemos el esquema eléctrico necesario para cablear los componentes: </p>
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Inclinometro/blob/master/Im%C3%A1genes/esquema%20electrico.PNG">
 </p>
-
+<p align="center">Imagen1: Esquema eléctrico</p>
 Una vez cableado todo correctamente procederemos a calibrar el sensor, explicado en el siguiente paso. Si hay alguna duda en el programa de arduino está indicado dónde va cada cable.
 
 ## Calibrado
@@ -48,11 +48,12 @@ Una vez hecho eso, cargaremos el programa en nuestro Arduino nano y ya lo tendre
 
 Una vez lo tenemos en marcha y funcionando correctamente, para hacer más compacto el proyecto y darle un acabado para montarlo en la moto he realizado una pequeña placa de PCB con una fresadora en mi instituto de FP. </p>
 
-En la imagen, la maqueta para presentar el funcionamiento del proyecto </p>
+En la imagen, la maqueta para presentar el funcionamiento del proyecto: </p>
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Inclinometro/blob/master/Im%C3%A1genes/Proyecto.PNG">
 </p>
+<p align="center">Imagen2: Proyecto</p>
 
 En la moto, en mi caso una Honda CBF 600 S, todo iría dentro del cuadro de instrumentos. El sensor seria lo único a tener en cuenta en la posición para ubicarlo dentro del cuadro, la parte del sensor que tiene que ir más adelantada es donde tiene los dos agujeros de sujeción y perpendicular al sentido de marcha con los cables hacia atrás. </p>
 Para alimentarlo, habría que comprobar con el polímetro los puntos para coger la alimentación a través de contacto.
