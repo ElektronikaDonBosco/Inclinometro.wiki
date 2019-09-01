@@ -12,7 +12,7 @@ Obtener en la pantalla los grados de inclinación en cada momento y con opción 
 En la siguiente tabla tenemos el material necesario para comprobar el funcionamiento del sensor y de la pantalla 
 Material Cantidad Arduino nano 1 MPU 6050 1 Pantalla Oled 0`96” 1 Resistencia 10K ohm 1 Interruptor/Pulsador 1 Protoboard 1 Cables Protoboard ± 15
 
-##Esquema eléctrico
+## Esquema eléctrico
 
 En la siguiente imagen tenemos el esquema eléctrico necesario para cablear los componentes </p>
 
@@ -52,25 +52,21 @@ Con el reducido tamaño del sensor, la pantalla y del arduino nano incluso podr�
 
 ## Referencias
 
-Las librerías con los programas de ejemplo los he obtenido de los siguientes enlaces. </p>
+Las librerías con los programas de ejemplo los he obtenido de los siguientes enlaces: </p>
 
-Para el sensor: https://github.com/Tockn/MPU6050_tockn </p>
+ - Para el sensor: https://github.com/Tockn/MPU6050_tockn </p>
 
-Para la pantalla: https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/ </p>
+ - Para la pantalla: https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/ </p>
 
-Programas </p>
 
-https://github.com/camerontech/inclinometer </p>
-
-https://github.com/Tockn/MPU6050_tockn Librería utilizada 03/05/2019 mpu6050 </p>
-
-Simulador esquema eléctrico http://fritzing.org/download/  </p>
+Simulador esquema eléctrico:</p>
+ - http://fritzing.org/download/  </p>
 
 3D </p>
 
-https://www.thingiverse.com/thing:2248520 </p>
+ - https://www.thingiverse.com/thing:2248520 </p>
 
-https://www.thingiverse.com/thing:40687 </p>
+ - https://www.thingiverse.com/thing:40687 </p>
 
 
 
