@@ -1,8 +1,7 @@
 ## Introducción
-
+Proyecto desarrollado por Jon Mikel Iturraran Garmendia.  </p>
 Este proyecto consiste en mostrar en una pequeña pantalla Oled de 0’96” el ángulo de inclinación de la moto en todo momento cogiendo la señal del sensor MPU6050 y controlado por un arduino nano. </p>
-Aprovechando que el sensor MPU6050 tiene también sensor de temperatura, mediante un pulsador/interruptor podremos cambiar si lo que nos muestra en pantalla es el ángulo de inclinación o la temperatura ambiente. </p>
-Proyecto desarrollado por Jon Mikel Iturraran Garmendia. 
+Aprovechando que el sensor MPU6050 tiene también sensor de temperatura, mediante un pulsador/interruptor podremos cambiar si lo que nos muestra en pantalla es el ángulo de inclinación o la temperatura ambiente.  </p> 
 
 ## Objetivo
 
